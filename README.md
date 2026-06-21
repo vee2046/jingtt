@@ -7,9 +7,11 @@ APP名`井条条`，记账app。全应用无广告，纯净app的使用速度真
 - APP设置中的大模型和飞书的token等配置均保存在您的设备中，不涉及网络存储。请妥善保管。
 - 中国大陆用户安装时会弹备案提示
 
-### 版本
+### 下载
 
-- [app-release.20260611.apk](./apk/app-release.20260611.apk)
+[📥 下载最新版本](https://github.com/vee2046/jingtt/releases/latest)
+
+查看所有版本请访问：[Releases](https://github.com/vee2046/jingtt/releases)
 
 ## 现有功能
 
