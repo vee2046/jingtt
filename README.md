@@ -1,6 +1,8 @@
 # jingtt
 
-APP名`井条条`，记账app。全应用无广告，纯净app的使用速度真的太爽了。
+`井条条`是一款干净、轻量、无广告的记账 App，支持语音记账、AI 智能识别、本地保存和飞书多维表格备份。
+
+你可以像聊天一样输入“今天午饭 28 元”，也可以直接语音记录，App 会自动识别金额、分类、时间和备注，确认后再入账。数据优先保存在手机本地，也可以同步到飞书多维表格备份。没有广告，没有推送，没有多余打扰，打开就是干干净净的记账界面。
 
 ## 安装前请注意
 
@@ -21,11 +23,11 @@ APP名`井条条`，记账app。全应用无广告，纯净app的使用速度真
 - 手填表单
 - 语音记账（需接入`豆包语音识别大模型 - 录音文件识别大模型`）
 
-[记账页面截图](./assets/记账.jpg)
+<a href="./assets/记账.jpg"><img src="./assets/记账.jpg" width="300" style="border:1px solid #ddd;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.15);" /></a>
 
 ### 账单
 
-[账单页面截图](./assets/账单.jpg?20260627)
+<a href="./assets/账单.jpg"><img src="./assets/账单.jpg?20260627" width="300" style="border:1px solid #ddd;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.15);" /></a>
 
 - 账单列表
 - 账单检索
@@ -33,14 +35,14 @@ APP名`井条条`，记账app。全应用无广告，纯净app的使用速度真
 
 ### 统计
 
-[统计页面截图](./assets/统计.jpg)
+<a href="./assets/统计.jpg"><img src="./assets/统计.jpg" width="300" style="border:1px solid #ddd;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.15);" /></a>
 
 ### 设置
 
 - 数据同步：飞书多维表格
 - minimax 大模型智能记账（可能有bug，看不出来多智能）
 
-[设置页面截图](./assets/设置.jpg)
+<a href="./assets/设置.jpg"><img src="./assets/设置.jpg" width="300" style="border:1px solid #ddd;border-radius:8px;box-shadow:0 4px 12px rgba(0,0,0,0.15);" /></a>
 
 ## 计划开发
 
